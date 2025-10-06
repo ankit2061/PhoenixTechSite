@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wings - PHOENIX Tech Club</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <canvas id="matrix-bg"></canvas>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">PHOENIX</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="wings.html" class="nav-link active">Wings</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="core-team.html" class="nav-link">Core Team</a></li>
+                <li><a href="web-team.html" class="nav-link">Web Team</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                <li><a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="join-btn">Join Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="wings-hero">
+        <h1 class="glitch-text" data-text="OUR WINGS">OUR WINGS</h1>
+        <p class="wings-subtitle">Specialized domains driving innovation at Phoenix</p>
+        <p class="wings-intro">Phoenix operates through four specialized wings, each focusing on different aspects of technical and creative development. Explore our wings and find your passion.</p>
+    </div>
+
+    <section class="section wings-showcase">
+        <div class="container">
+            <div class="wings-grid">
+                
+                <div class="wing-showcase-card robonix-card" data-wing="robonix">
+                    <div class="wing-icon">🤖</div>
+                    <h2 class="wing-name">Robonix</h2>
+                    <p class="wing-tagline">Building Tomorrow's Machines Today</p>
+                    
+                    <div class="wing-description">
+                        <p>The robotics club of Phoenix introducing engineers to creating objects from scratch—RC cars, drones, line followers, robotic arms, or maybe the next Iron Man suit. Robonix bridges theoretical knowledge with hands-on experience in the world of robotics and automation.</p>
+                        <p>We work with microcontrollers like Arduino and Raspberry Pi, design circuits, program embedded systems, and build mechanical structures. From basic line-following robots to advanced IoT-enabled projects, Robonix is where imagination meets engineering.</p>
+                    </div>
+
+                    <div class="wing-activities">
+                        <h3>What We Do</h3>
+                        <ul>
+                            <li>Weekly robotics workshops and build sessions</li>
+                            <li>Microcontroller programming (Arduino, ESP32, Raspberry Pi)</li>
+                            <li>Robot competitions and hackathons</li>
+                            <li>3D modeling and printing for robot parts</li>
+                            <li>IoT and automation projects</li>
+                            <li>Sensor integration and circuit design</li>
+                        </ul>
+                    </div>
+
+                    <div class="wing-skills">
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">Embedded Systems</span>
+                        <span class="skill-tag">Circuit Design</span>
+                        <span class="skill-tag">3D Modeling</span>
+                        <span class="skill-tag">IoT</span>
+                        <span class="skill-tag">Robotics</span>
+                    </div>
+                </div>
+
+                <div class="wing-showcase-card eloquense-card" data-wing="eloquense">
+                    <div class="wing-icon">🎤</div>
+                    <h2 class="wing-name">Eloquense</h2>
+                    <p class="wing-tagline">Where Words Meet Power</p>
+                    
+                    <div class="wing-description">
+                        <p>The official literary club of Netaji Subhash Engineering College under Phoenix. A platform where students express thoughts and perspectives through debates, open mics, creative writing, poetry slams, and public speaking events.</p>
+                        <p>Eloquense helps students grow out of their fears, tie up their thoughts coherently, and prove their mettle in the realm of words and oratory. We believe that technical skills must be complemented with strong communication abilities, and we're here to nurture that balance.</p>
+                    </div>
+
+                    <div class="wing-activities">
+                        <h3>What We Do</h3>
+                        <ul>
+                            <li>Weekly debate sessions and open mic nights</li>
+                            <li>Public speaking workshops and training</li>
+                            <li>Creative writing competitions and poetry slams</li>
+                            <li>Literary events and book club discussions</li>
+                            <li>Interview preparation and soft skills development</li>
+                            <li>Collaboration with other literary communities</li>
+                        </ul>
+                    </div>
+
+                    <div class="wing-skills">
+                        <span class="skill-tag">Public Speaking</span>
+                        <span class="skill-tag">Debate Techniques</span>
+                        <span class="skill-tag">Creative Writing</span>
+                        <span class="skill-tag">Critical Thinking</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Presentation</span>
+                    </div>
+                </div>
+
+                <div class="wing-showcase-card cybernix-card" data-wing="cybernix">
+                    <div class="wing-icon">💻</div>
+                    <h2 class="wing-name">Cybernix</h2>
+                    <p class="wing-tagline">Code. Compete. Conquer.</p>
+                    
+                    <div class="wing-description">
+                        <p>Keeping up with the needs of the hour, Cybernix focuses on IT-based activities and competitive coding. From algorithm challenges and hackathons to web development workshops and app development sessions, Cybernix empowers students with cutting-edge programming skills.</p>
+                        <p>We conduct coding bootcamps, DSA (Data Structures & Algorithms) sessions, tech talks, and collaborative project development to prepare students for technical interviews and real-world software engineering challenges. Whether you're a beginner or an experienced coder, Cybernix has something for everyone.</p>
+                    </div>
+
+                    <div class="wing-activities">
+                        <h3>What We Do</h3>
+                        <ul>
+                            <li>Daily coding practice and DSA sessions</li>
+                            <li>Web development workshops (Frontend & Backend)</li>
+                            <li>Hackathons and coding competitions</li>
+                            <li>App development training (Android, iOS, Flutter)</li>
+                            <li>Tech talks with industry professionals</li>
+                            <li>Open source contribution guidance</li>
+                        </ul>
+                    </div>
+
+                    <div class="wing-skills">
+                        <span class="skill-tag">DSA</span>
+                        <span class="skill-tag">Web Development</span>
+                        <span class="skill-tag">Competitive Programming</span>
+                        <span class="skill-tag">App Development</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                    </div>
+                </div>
+
+                <div class="wing-showcase-card illustro-card" data-wing="illustro">
+                    <div class="wing-icon">📸</div>
+                    <h2 class="wing-name">Illustro</h2>
+                    <p class="wing-tagline">Capturing Moments, Creating Memories</p>
+                    
+                    <div class="wing-description">
+                        <p>The official photography wing of Phoenix capturing the essence of every moment. Illustro documents college events, tech fests, workshops, and cultural activities through the lens, preserving Phoenix's legacy in pixels.</p>
+                        <p>We teach photography fundamentals, composition techniques, lighting, photo editing (Lightroom, Photoshop), and visual storytelling. From portrait photography to event coverage, drone photography to product shoots, Illustro members develop their creative vision while building a comprehensive portfolio.</p>
+                    </div>
+
+                    <div class="wing-activities">
+                        <h3>What We Do</h3>
+                        <ul>
+                            <li>Event photography and videography coverage</li>
+                            <li>Photography workshops and editing sessions</li>
+                            <li>Photo walks and outdoor shoots</li>
+                            <li>Portfolio building and critique sessions</li>
+                            <li>Drone photography and aerial shots</li>
+                            <li>Collaboration with other clubs for media coverage</li>
+                        </ul>
+                    </div>
+
+                    <div class="wing-skills">
+                        <span class="skill-tag">Photography</span>
+                        <span class="skill-tag">Photo Editing</span>
+                        <span class="skill-tag">Videography</span>
+                        <span class="skill-tag">Composition</span>
+                        <span class="skill-tag">Lighting</span>
+                        <span class="skill-tag">Visual Storytelling</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section find-your-wing">
+        <div class="container">
+            <h2 class="section-title glitch-hover" data-text="Which Wing Calls to You?">Which Wing Calls to You?</h2>
+            <p class="find-wing-text">Phoenix wings are open to all NSEC students. Whether you're passionate about building robots, expressing through words, mastering code, or capturing moments—there's a place for you here.</p>
+            
+            <div class="wing-cta-grid">
+                <a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="wing-cta-btn robonix-btn">
+                    <span class="wing-cta-icon">🤖</span>
+                    <span>Join Robonix</span>
+                </a>
+                <a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="wing-cta-btn eloquense-btn">
+                    <span class="wing-cta-icon">🎤</span>
+                    <span>Join Eloquense</span>
+                </a>
+                <a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="wing-cta-btn cybernix-btn">
+                    <span class="wing-cta-icon">💻</span>
+                    <span>Join Cybernix</span>
+                </a>
+                <a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="wing-cta-btn illustro-btn">
+                    <span class="wing-cta-icon">📸</span>
+                    <span>Join Illustro</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section collaboration-section">
+        <div class="container">
+            <h2 class="section-title glitch-hover" data-text="Cross-Wing Collaboration">Cross-Wing Collaboration</h2>
+            <div class="collaboration-content">
+                <p class="collaboration-text">Wings don't work in isolation. Cybernix builds websites for events, Illustro captures them, Eloquense hosts them, and Robonix showcases tech demos. Together, we create magic.</p>
+                
+                <div class="collaboration-visual">
+                    <div class="collab-node robonix-node">
+                        <div class="collab-icon">🤖</div>
+                        <p>Robonix</p>
+                    </div>
+                    <div class="collab-connector"></div>
+                    <div class="collab-node eloquense-node">
+                        <div class="collab-icon">🎤</div>
+                        <p>Eloquense</p>
+                    </div>
+                    <div class="collab-connector"></div>
+                    <div class="collab-node cybernix-node">
+                        <div class="collab-icon">💻</div>
+                        <p>Cybernix</p>
+                    </div>
+                    <div class="collab-connector"></div>
+                    <div class="collab-node illustro-node">
+                        <div class="collab-icon">📸</div>
+                        <p>Illustro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer enhanced-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="core-team.html">Core Team</a></li>
+                    <li><a href="web-team.html">Web Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Join Phoenix</h3>
+                <p>Become part of the Phoenix family</p>
+                <a href="https://chat.whatsapp.com/LolTbdEVT6MKGJhDPFWXMe?mode=ems_qr_t" target="_blank" class="footer-join-btn">WhatsApp Community</a>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <div class="social-icons">
+                    <span class="social-icon">📱</span>
+                    <span class="social-icon">🌐</span>
+                    <span class="social-icon">📧</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PHOENIX - Tech Club NSEC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
